@@ -50,6 +50,9 @@ In particular:
 
 Users are responsible for complying with the applicable licenses and terms for third-party components they use or redistribute.
 
+### Acknowledgements
+This research was supported by the Research Foundation - Flanders (FWO Grant 12A9L25N) and facilitated by the DiSSCo Flanders infrastructure (FWO Project I001625N).
+
 #### Previous release
 
 The previous (outdated) code and dataset are available at [herbarium-rulers](https://github.com/kymillev/herbarium-rulers).
