@@ -2,7 +2,7 @@
 
 Install uv: https://docs.astral.sh/uv/getting-started/installation/
 
-From this directory, the default environment is PyTorch (CUDA 13), flash-attn, DINOv3, LoMa, PaddleOCR, and RF-DETR:
+From this directory, the default environment uses PyTorch (CUDA 13), flash-attn, DINOv3, LoMa, PaddleOCR, and RF-DETR:
 
 ```bash
 uv sync
@@ -27,4 +27,4 @@ Download the DINO and RF-DETR weights from URL and put them in `models/`.
 - DINOv3 ViT-L/16, used at `models/dinov3-vitl16-pretrain-lvd1689m`. Original weights: [facebook/dinov3-vitl16-pretrain-lvd1689m](https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m).
 - Finetuned RF-DETR Seg Nano ruler checkpoint, used at `models/rf_detr_seg_nano_rulers.pth`. Original model: [Roboflow/rf-detr-seg-nano](https://huggingface.co/Roboflow/rf-detr-seg-nano).
 
-CLIP is optional. Download it from URL2 and put it in `models/PE-Core-L-14-336/` (`open_clip_pytorch_model.bin`). Original weights: [facebook/PE-Core-L14-336](https://huggingface.co/facebook/PE-Core-L14-336).
+CLIP is optional. Download it from [facebook/PE-Core-L14-336](https://huggingface.co/facebook/PE-Core-L14-336) and put it in `models/PE-Core-L-14-336/` (`open_clip_pytorch_model.bin`).
